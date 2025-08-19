@@ -1,0 +1,1 @@
+<span class="font-display text-8xl">KineTek</span>
