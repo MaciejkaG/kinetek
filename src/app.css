@@ -1,18 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
 
-:root {
-  --font-display: 'Inter', sans-serif;
-  --font-body: 'Inter', sans-serif;
+/* .parkinsans-<uniquifier> {
+  font-family: "Parkinsans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
 
-  --background: white;
-  --foreground: black;
+.roboto-flex-<uniquifier> {
+  font-family: "Roboto Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "GRAD" 0,
+    "XOPQ" 96,
+    "XTRA" 468,
+    "YOPQ" 79,
+    "YTAS" 750,
+    "YTDE" -203,
+    "YTFI" 738,
+    "YTLC" 514,
+    "YTUC" 712;
+}
+    
+.raleway-<uniquifier> {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+:root {
+  --font-display: "Parkinsans", sans-serif;
+  --font-body: "Raleway", sans-serif;
+
+  --background: oklch(90% 0.01 45);
+  --foreground: oklch(5% 0.01 45);
+
+  --link: oklch(55% 0.2 45);
+  --discreet: oklch(20% 0.01 45);
 }
 
 .dark {
-  --background: oklch(0.1 0.01 45);
-  --foreground: oklch(0.95 0.01 45);
+  --background: oklch(10% 0.01 45);
+  --foreground: oklch(95% 0.01 45);
+
+  --link: oklch(80% 0.2 45);
+  --discreet: oklch(75% 0.01 45);
 }
 
 @theme inline {
@@ -21,6 +62,8 @@
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-link: var(--link);
+  --color-discreet: var(--discreet);
 }
 
 body {
